@@ -1,7 +1,7 @@
 # «Оно тебе надо»
 
 Статическая вёрстка учебного проекта по макету аукциона.
-Ссылка на репозиторий: https://github.com/Voolman/ono-tebe-nado-ad
+Ссылка на репозиторий: https://github.com/byllkaa/ono-tebe-nado-ad
 
 ## Запуск
 
